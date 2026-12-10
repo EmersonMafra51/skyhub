@@ -1,0 +1,27 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Java / Maven
+target/
+*.class
+*.log
+
+# Angular / Node.js
+node_modules/
+dist/
+.angular/
+
+# Tests
+coverage/
+
+# Operating system
+.DS_Store
+Thumbs.db
