@@ -1,0 +1,20 @@
+
+services:
+  postgres:
+    image: postgres:18
+    container_name: skylanderz-db
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: skylanderz_hub
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+
+    ports:
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+
+    volumes:
+      - skyhub_data:/var/lib/postgresql
+
+volumes:
+  skyhub_data:

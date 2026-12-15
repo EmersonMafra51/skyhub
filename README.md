@@ -17,7 +17,7 @@ competitiva FTC - SESI Boqueirão.
 - Spring Boot
 - Spring Security
 - JWT
-- Angular 21
+- Angular 22
 - TypeScript
 - PostgreSQL 18
 - Flyway
